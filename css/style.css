@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+}
+
+.asthetiq-logo {
+  height: 3.5rem;
+}
+
+.navbar{
+background-color: white !important;
+}
+
+.carousel-item {
+  background-image: linear-gradient(150deg, #27273d, #4C2A59, #9E4B8A);
+}
+
+.headline {
+  background-color: #14151A;
+}
+
+.new-tag, .btn-explore, .btn-login {
+  background-color: #4C2A59 !important;
+}
+
+.btn-explore:hover {
+  background-color: #25262b !important;
+}
+
+.btn-atc {
+  background-color: #4C2A59 !important;
+  transition: 1s ease;
+
+}
+
+.product-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.5s ease-out;
+  /* box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); */
+  /* .product-card{ */
+  box-shadow: 0 4px 8px 0 #401e726d, 0 6px 20px 0 #401e7270;
+}
+
+
+.product-card img {
+  height: 240px; /* Adjust based on layout */
+  object-fit: contain;
+  width: 100%;
+}
+
+.product-card:hover {
+  background-image: linear-gradient(150deg, #27273d7f, #4c2a5983, #9e4b8b81);
+  transform: scale(1.1);
+}
+
+.product-card:hover .card-img-top{
+  opacity: 65%;
+}
+
+.product-card:hover .btn-atc {
+  background-color: #14151A !important;
+}
+
+.links {
+    letter-spacing: 0.5px;
+    padding: 0 10px;
+}
+.links::after {
+    content: "";
+    position: absolute;
+    background-image: linear-gradient(150deg, #27273d, #4C2A59, #9E4B8A);
+    height: 2.5px;
+    width: 0px;
+    left: 0;
+    bottom: 1px;
+    transition: 0.5s;
+}
+
+.links:hover::after {
+    width: 100%;
+}
+
+.product-card:hover {
+  background-image: linear-gradient(150deg, #27273d7f, #4c2a5983, #9e4b8b81);
+  transform: scale(1.1);
+}
+
+.product-card:hover .card-img-top{
+  opacity: 65%;
+}
+
+.customer-support {
+  border-top-left-radius: 50%;
+  border-top-right-radius: 50%;
+  background-color: #14151A !important;
+}

@@ -1,0 +1,26 @@
+purple color code
+401283
+
+black color code
+14151A
+
+background-image: linear-gradient(150deg, #27273d, #4C2A59, #9E4B8A);
+
+checkout
+security
+fast delivery
+customer support
+money back guarantee
+
+<div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="<?= $product['image']; ?>" class="card-img-top" alt="<?= $product['name']; ?>" style="height: 250px; object-fit: contain; border-radius: 8px;">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title"><?= $product['name']; ?></h5>
+                            <p class="card-text"><?= $product['description']; ?></p>
+                            <p class="text-muted">Category: <?= $product['category']; ?></p>
+                            <p class="mt-auto fw-bold">Price: Rs.<?= $product['price']; ?></p>
+                            
+                        </div>
+                    </div>
+                </div>

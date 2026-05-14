@@ -1,0 +1,47 @@
+<?php
+    session_start();
+    include './includes/db.php';
+    include './includes/header.php';
+
+    if ($_SERVER['REQUEST_METHOD'] == "POST") {
+        $username = $_POST['username'];
+        $password = $_POST['password'];
+
+        $sql = "SELECT * FROM users where username = '$username'";
+
+        $result = $conn->query($sql);
+
+        if ($row = $result->fetch_assoc()) {
+                
+            if (password_verify($password, $row['password'])) {
+                $_SESSION['user'] = $row['username'];
+                header("Location: index.php");
+            } else {
+                ?>
+                    <div class="container mt-5 w-50">
+                    <p class="alert alert-warning">Incorrect Password</p>
+                    </div>
+
+                <?php
+            }
+            
+
+        } else {
+            ?>
+                    <div class="container mt-5 w-50">
+                    <p class="alert alert-danger">User Not Found</p>
+                    </div>
+            <?php
+        }
+        
+        ?>
+        
+                    <div class="container mt-3 w-50">
+                        <a href="login.php" class="btn btn-primary">Try Again</a>
+                    </div>
+
+        <?php
+
+    }
+
+?>

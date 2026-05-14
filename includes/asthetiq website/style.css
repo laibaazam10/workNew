@@ -1,0 +1,39 @@
+body {
+      background-color: white;
+      margin: 0px;
+      padding: 0px;
+        }
+    .product-container {
+      background:#f1f1f1;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+
+    }
+    .color-dot {
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 8px;
+      cursor: pointer;
+      border: 2px solid #ddd;
+    }
+    .color-dot.active {
+      border-color: #000;
+    }
+    .size-box {
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      padding: 5px 12px;
+      margin-right: 8px;
+      cursor: pointer;
+    }
+    .size-box {
+      border-color: #000;
+      background-color: #f1f1f1;
+    }
+    .price {
+      font-size: 24px;
+      font-weight: 600;
+    }
